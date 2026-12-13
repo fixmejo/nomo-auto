@@ -363,7 +363,7 @@ No telemetry · no central account · credentials stay in your local database (`
 Headless 24/7 worker · Google/Meta OAuth sign-in flows · visual node editor · teams & roles · PDF/Excel reports · Tamil voice.
 
 ## 🤝 Connect with us
-🐙 [github.com/fixmejo](https://github.com/fixmejo) · 📸 [@yashwanthan.mj](https://instagram.com/yashwanthan.mj) · 💬 +91 9025012360 · ✉️ fixmejo@gmail.com
+🐙 [github.com/fixmejo](https://github.com/fixmejo) · 📸 [@yashwanthan.mj](https://instagram.com/yashwanthan.mj) · 💬 +91 9025012360 · ✉️ softwo.fixmejo@gmail.com
 
 <div align="center">
 
