@@ -1,0 +1,11 @@
+services:
+  nomo-auto:
+    build: .
+    ports: ["8080:8080"]
+    environment:
+      - NOMO_DB=/app/data/nomo.db
+      # - NOMO_PASSWORD=change-me
+      # - PUBLIC_URL=https://app.example.com   # lets Instagram download uploaded photos
+      # - NOMO_MAX_UPLOAD_MB=500
+    volumes: ["./data:/app/data"]
+    restart: unless-stopped
