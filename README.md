@@ -54,59 +54,43 @@
 
 **Dashboard — followers, net new followers, DMs, comments, replies**
 
-![Dashboard](docs/screenshots/01-dashboard.png)
+<img width="1440" height="1100" alt="01-dashboard" src="https://github.com/user-attachments/assets/31fca9d5-0e24-4811-9828-a010b7375bd1" />
+
 
 **Automation hub — DM · Comment · Chat, response AI, safety**
 
-![Automation hub](docs/screenshots/02-automation.png)
+<img width="1440" height="1100" alt="02-automation" src="https://github.com/user-attachments/assets/d010ad50-985e-4894-b3f1-1fdf63c13be9" />
+
 
 **DM Automation**
 
-![DM Automation](docs/screenshots/03-dm-automation.png)
+<img width="1440" height="900" alt="03-dm-automation" src="https://github.com/user-attachments/assets/fb4d0cf1-8466-41af-b9dd-65eafbf7e56c" />
+
 
 **Comment Automation**
 
-![Comment Automation](docs/screenshots/04-comment-automation.png)
+<img width="1440" height="900" alt="04-comment-automation" src="https://github.com/user-attachments/assets/0f4d4e5f-fba3-4a78-861c-89d0d6a37fbb" />
+
 
 **Chat Automation (WhatsApp · Messenger · Telegram)**
 
-![Chat Automation (WhatsApp · Messenger · Telegram)](docs/screenshots/05-chat-automation.png)
+<img width="1440" height="900" alt="05-chat-automation" src="https://github.com/user-attachments/assets/00612e34-311b-4b7d-9cab-76d826733d4b" />
+
 
 **Unified Inbox**
 
-![Unified Inbox](docs/screenshots/06-unified-inbox.png)
+<img width="1440" height="900" alt="06-unified-inbox" src="https://github.com/user-attachments/assets/d3a6c2fb-6945-4ada-bddd-8ce91f94629e" />
+
 
 **Integrations — official API keys, live status, brand logos**
 
-![Integrations](docs/screenshots/07-integrations.png)
+<img width="1440" height="1200" alt="07-integrations" src="https://github.com/user-attachments/assets/46bcb426-3d31-4ede-8b7f-42e2e2d0afae" />
+
 
 **Content Studio — templates, AI tools, live preview, calendar**
 
-![Content Studio](docs/screenshots/08-content-studio.png)
+<img width="1440" height="1500" alt="08-content-studio" src="https://github.com/user-attachments/assets/ee252232-2efd-49d8-80c3-0896d9479e32" />
 
-**NOMO AI Chat — pick any connected AI model beside the message box**
-
-![NOMO AI Chat](docs/screenshots/09-ai-chat.png)
-
-**Contacts — search, filters, status, bulk actions**
-
-![Contacts](docs/screenshots/10-contacts.png)
-
-**Settings — business knowledge from PDF, website and text**
-
-![Settings](docs/screenshots/11-settings-knowledge.png)
-
-**Contact & Support — About Nomo Auto**
-
-![Contact & Support](docs/screenshots/12-contact-support-about.png)
-
-**Command Center**
-
-![Command Center](docs/screenshots/13-command-center.png)
-
-**Safety & compliance — reply delay 5/30/60 s, limits, auto-pause**
-
-![Safety & compliance](docs/screenshots/15-safety-compliance.png)
 
 ## 🔌 Supported apps
 
